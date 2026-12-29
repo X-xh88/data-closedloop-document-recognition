@@ -1,8 +1,10 @@
-# 按课程要求，不提交任何权重、数据集与个人答题文档
+# 本地提交包不含权重、数据集与个人答题文档；模型权重仅通过 GitHub 链接提供查验
 *.pt
 *.onnx
 *.pth
-models/
+!models/
+!models/**/*.pt
+!models/**/*.onnx
 models_synthetic_backup/
 data/
 docs/
