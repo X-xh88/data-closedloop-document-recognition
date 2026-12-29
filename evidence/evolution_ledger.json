@@ -1,0 +1,82 @@
+[
+  {
+    "version": "v0_cold",
+    "data_version": "v0_cold",
+    "strategy": "cold_start",
+    "n_samples": 30,
+    "mAP50": 0.4545,
+    "ap50_per_class": [
+      0.4027,
+      0.2861,
+      0.3409,
+      0.7884
+    ],
+    "latency_ms": 23.3,
+    "size_mb": 6.18,
+    "delta_mAP50": 0.0
+  },
+  {
+    "version": "v1_feedback",
+    "data_version": "v1_feedback",
+    "strategy": "feedback",
+    "n_samples": 90,
+    "mAP50": 0.6706,
+    "ap50_per_class": [
+      0.6497,
+      0.6064,
+      0.4901,
+      0.9363
+    ],
+    "latency_ms": 70.44,
+    "size_mb": 6.18,
+    "delta_mAP50": 0.2161
+  },
+  {
+    "version": "v2_feedback",
+    "data_version": "v2_feedback",
+    "strategy": "feedback",
+    "n_samples": 150,
+    "mAP50": 0.7287,
+    "ap50_per_class": [
+      0.806,
+      0.6315,
+      0.5139,
+      0.9633
+    ],
+    "latency_ms": 18.25,
+    "size_mb": 6.18,
+    "delta_mAP50": 0.0581
+  },
+  {
+    "version": "v3_feedback",
+    "data_version": "v3_feedback",
+    "strategy": "feedback",
+    "n_samples": 210,
+    "mAP50": 0.7968,
+    "ap50_per_class": [
+      0.8545,
+      0.7322,
+      0.6185,
+      0.9821
+    ],
+    "latency_ms": 20.67,
+    "size_mb": 6.18,
+    "delta_mAP50": 0.0681
+  },
+  {
+    "version": "v1_random",
+    "data_version": "v1_random",
+    "strategy": "random",
+    "n_samples": 90,
+    "mAP50": 0.5617,
+    "ap50_per_class": [
+      0.5749,
+      0.4031,
+      0.4177,
+      0.851
+    ],
+    "latency_ms": 19.46,
+    "size_mb": 6.18,
+    "delta_mAP50": -0.2351
+  }
+]

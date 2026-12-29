@@ -1,0 +1,38 @@
+# 数据闭环驱动的模型进化系统 —— 复现环境声明
+# 与三元组 (数据集版本 + configs/train.json + code_version) 配套使用。
+# code_version 标记为 git:local-uncommitted-20261214（本地未提交快照，无 git 仓库）；
+# 当前源码快照校验和（18 个 .py；仅注释/docstring 补充，代码 AST 与实验时一致）：
+#   sha256 = 97df83f0954ff4976fe876f09749d8215408046d647270c7ac9de2a19e866d78
+# 核对命令：
+#   python -c "import hashlib,pathlib; h=hashlib.sha256(); fs=sorted(list(pathlib.Path('scripts').glob('*.py'))+list(pathlib.Path('service').glob('*.py'))); [ (h.update(p.name.encode()), h.update(p.read_bytes())) for p in fs ]; print(len(fs), h.hexdigest())"
+# 基线硬件：NVIDIA Quadro T2000 4GB / Windows 10 / CUDA 13.0；CPU 时延在同级 CPU 上可比。
+name: pytorch2
+channels:
+  - defaults
+dependencies:
+  - python=3.13.5
+  - pip=26.1.1
+  - pip:
+      - torch==2.12.0+cu130
+      - torchvision==0.27.0+cu130
+      - ultralytics==8.4.197
+      - rapidocr-onnxruntime==1.2.3
+      - onnx==1.23.2
+      - onnxruntime==1.31.1
+      - onnxslim==0.1.99
+      - fastapi==0.168.0
+      - uvicorn==0.56.0
+      - pydantic==2.14.2
+      - numpy==2.4.4
+      - pandas==3.1.2
+      - pyarrow==26.0.1
+      - opencv-python==5.0.0.93
+      - pillow==12.2.0
+      - scipy==1.18.0
+      - matplotlib==3.11.1
+      - tqdm==4.70.1
+      - requests==2.34.2
+      - pyyaml==6.0.3
+      - python-docx==1.2.0
+      - huggingface_hub==2.7.0
+      - psutil==7.2.2

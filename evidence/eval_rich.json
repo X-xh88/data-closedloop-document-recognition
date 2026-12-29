@@ -1,0 +1,197 @@
+[
+  {
+    "version": "v0_cold",
+    "mAP50": 0.4545,
+    "mAP50_95": 0.2578,
+    "ap50_per_class": [
+      0.4027,
+      0.2861,
+      0.3409,
+      0.7884
+    ],
+    "recall_field": 0.4895,
+    "text_exact_acc": 0.37,
+    "text_word_recall": 0.37,
+    "text_char_acc": 0.5897,
+    "per_type": {
+      "item": {
+        "n": 119,
+        "hit": 46,
+        "exact": 15
+      },
+      "price": {
+        "n": 120,
+        "hit": 52,
+        "exact": 70
+      },
+      "qty": {
+        "n": 115,
+        "hit": 46,
+        "exact": 1
+      },
+      "total": {
+        "n": 120,
+        "hit": 88,
+        "exact": 52
+      }
+    },
+    "latency_ms": 526.91,
+    "size_mb": 6.18
+  },
+  {
+    "version": "v1_feedback",
+    "mAP50": 0.6706,
+    "mAP50_95": 0.4179,
+    "ap50_per_class": [
+      0.6497,
+      0.6064,
+      0.4901,
+      0.9363
+    ],
+    "recall_field": 0.654,
+    "text_exact_acc": 0.3757,
+    "text_word_recall": 0.3757,
+    "text_char_acc": 0.5985,
+    "per_type": {
+      "item": {
+        "n": 119,
+        "hit": 78,
+        "exact": 29
+      },
+      "price": {
+        "n": 120,
+        "hit": 70,
+        "exact": 92
+      },
+      "qty": {
+        "n": 115,
+        "hit": 50,
+        "exact": 0
+      },
+      "total": {
+        "n": 120,
+        "hit": 112,
+        "exact": 68
+      }
+    },
+    "latency_ms": 583.98,
+    "size_mb": 6.18
+  },
+  {
+    "version": "v2_feedback",
+    "mAP50": 0.7287,
+    "mAP50_95": 0.4776,
+    "ap50_per_class": [
+      0.806,
+      0.6315,
+      0.5139,
+      0.9633
+    ],
+    "recall_field": 0.6561,
+    "text_exact_acc": 0.3792,
+    "text_word_recall": 0.3792,
+    "text_char_acc": 0.6181,
+    "per_type": {
+      "item": {
+        "n": 119,
+        "hit": 90,
+        "exact": 36
+      },
+      "price": {
+        "n": 120,
+        "hit": 66,
+        "exact": 93
+      },
+      "qty": {
+        "n": 115,
+        "hit": 40,
+        "exact": 1
+      },
+      "total": {
+        "n": 120,
+        "hit": 115,
+        "exact": 63
+      }
+    },
+    "latency_ms": 481.97,
+    "size_mb": 6.18
+  },
+  {
+    "version": "v3_feedback",
+    "mAP50": 0.7968,
+    "mAP50_95": 0.5407,
+    "ap50_per_class": [
+      0.8545,
+      0.7322,
+      0.6185,
+      0.9821
+    ],
+    "recall_field": 0.7848,
+    "text_exact_acc": 0.4068,
+    "text_word_recall": 0.4068,
+    "text_char_acc": 0.6001,
+    "per_type": {
+      "item": {
+        "n": 119,
+        "hit": 101,
+        "exact": 37
+      },
+      "price": {
+        "n": 120,
+        "hit": 92,
+        "exact": 124
+      },
+      "qty": {
+        "n": 115,
+        "hit": 64,
+        "exact": 3
+      },
+      "total": {
+        "n": 120,
+        "hit": 115,
+        "exact": 74
+      }
+    },
+    "latency_ms": 445.67,
+    "size_mb": 6.18
+  },
+  {
+    "version": "v1_random",
+    "mAP50": 0.5617,
+    "mAP50_95": 0.3465,
+    "ap50_per_class": [
+      0.5749,
+      0.4031,
+      0.4177,
+      0.851
+    ],
+    "recall_field": 0.5527,
+    "text_exact_acc": 0.3232,
+    "text_word_recall": 0.3232,
+    "text_char_acc": 0.6089,
+    "per_type": {
+      "item": {
+        "n": 119,
+        "hit": 69,
+        "exact": 17
+      },
+      "price": {
+        "n": 120,
+        "hit": 45,
+        "exact": 77
+      },
+      "qty": {
+        "n": 115,
+        "hit": 51,
+        "exact": 2
+      },
+      "total": {
+        "n": 120,
+        "hit": 97,
+        "exact": 42
+      }
+    },
+    "latency_ms": 432.07,
+    "size_mb": 6.18
+  }
+]

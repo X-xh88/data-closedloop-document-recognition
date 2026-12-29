@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "base_weights": "yolov8n.pt",
+  "epochs": 40,
+  "imgsz": 480,
+  "batch": 16,
+  "lr0": 0.01,
+  "device": 0,
+  "latency_n": 40,
+  "code_version": "git:local-uncommitted-20261214",
+  "note": "唯一训练配置源。三元组(数据集版本+本配置+代码版本)可复现任一历史模型。"
+}

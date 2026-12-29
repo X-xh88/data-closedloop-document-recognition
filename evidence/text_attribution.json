@@ -1,0 +1,62 @@
+{
+  "yolo_version": "multi",
+  "n_fields": 224,
+  "metric": "word-level recall",
+  "versions": {
+    "v0_cold": {
+      "lexicon_sizes": {
+        "item": 168,
+        "price": 64,
+        "qty": 12,
+        "total": 114
+      },
+      "raw_text_exact_acc": 0.4362,
+      "corrected_text_exact_acc": 0.4362,
+      "n_words": 768
+    },
+    "v1_feedback": {
+      "lexicon_sizes": {
+        "item": 328,
+        "price": 131,
+        "qty": 27,
+        "total": 212
+      },
+      "raw_text_exact_acc": 0.4362,
+      "corrected_text_exact_acc": 0.4362,
+      "n_words": 768
+    },
+    "v1_random": {
+      "lexicon_sizes": {
+        "item": 430,
+        "price": 152,
+        "qty": 22,
+        "total": 255
+      },
+      "raw_text_exact_acc": 0.4362,
+      "corrected_text_exact_acc": 0.4362,
+      "n_words": 768
+    },
+    "v2_feedback": {
+      "lexicon_sizes": {
+        "item": 572,
+        "price": 204,
+        "qty": 42,
+        "total": 313
+      },
+      "raw_text_exact_acc": 0.4362,
+      "corrected_text_exact_acc": 0.4362,
+      "n_words": 768
+    },
+    "v3_feedback": {
+      "lexicon_sizes": {
+        "item": 728,
+        "price": 244,
+        "qty": 60,
+        "total": 393
+      },
+      "raw_text_exact_acc": 0.4362,
+      "corrected_text_exact_acc": 0.4362,
+      "n_words": 768
+    }
+  }
+}

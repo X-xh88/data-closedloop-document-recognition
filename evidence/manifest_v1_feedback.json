@@ -1,0 +1,1714 @@
+{
+  "version": "v1_feedback",
+  "parent": "v0_cold",
+  "strategy": "feedback",
+  "seed": 2026,
+  "added_ids": [
+    "cord_0559",
+    "cord_0361",
+    "cord_0249",
+    "cord_0232",
+    "cord_0163",
+    "cord_0568",
+    "cord_0221",
+    "cord_0196",
+    "cord_0139",
+    "cord_0118",
+    "cord_0107",
+    "cord_0005",
+    "cord_0442",
+    "cord_0402",
+    "cord_0420",
+    "cord_0104",
+    "cord_0317",
+    "cord_0651",
+    "cord_0048",
+    "cord_0242",
+    "cord_0308",
+    "cord_0415",
+    "cord_0056",
+    "cord_0047",
+    "cord_0594",
+    "cord_0287",
+    "cord_0251",
+    "cord_0528",
+    "cord_0698",
+    "cord_0286",
+    "cord_0409",
+    "cord_0512",
+    "cord_0491",
+    "cord_0065",
+    "cord_0288",
+    "cord_0194",
+    "cord_0551",
+    "cord_0122",
+    "cord_0532",
+    "cord_0533",
+    "cord_0219",
+    "cord_0434",
+    "cord_0671",
+    "cord_0515",
+    "cord_0357",
+    "cord_0565",
+    "cord_0218",
+    "cord_0273",
+    "cord_0682",
+    "cord_0549",
+    "cord_0161",
+    "cord_0610",
+    "cord_0604",
+    "cord_0629",
+    "cord_0075",
+    "cord_0421",
+    "cord_0160",
+    "cord_0201",
+    "cord_0216",
+    "cord_0398"
+  ],
+  "stats": {
+    "total": 90,
+    "train": 84,
+    "val": 6,
+    "source_composition": {
+      "public": 90
+    },
+    "hard_type_distribution": {
+      "none": 36,
+      "boxshift": 54
+    },
+    "light_coverage": {
+      "normal": 43,
+      "dim": 8,
+      "glare": 38,
+      "bright": 1
+    },
+    "angle_coverage": {
+      "0": 90
+    },
+    "background_coverage": {
+      "thermal": 90
+    }
+  },
+  "samples": [
+    {
+      "id": "cord_0005",
+      "sha256": "a8bfa060034b212551c38500206618f498ec814a193592a365b342c9977fc284",
+      "meta": {
+        "image_id": "cord_0005",
+        "source": "public",
+        "item": "Chicken HCC. 1Pcs",
+        "price": "15.000",
+        "qty": "1",
+        "total": "Sub Total 15,000 P.Rest 10 % 1,500 Total",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0020",
+      "sha256": "9b2558f86aa7a269a4ded23476b17f58726d1f78c073e111cc68e8ae66dce9a8",
+      "meta": {
+        "image_id": "cord_0020",
+        "source": "public",
+        "item": "DONAT GULA",
+        "price": "@11000 11,000",
+        "qty": "1X",
+        "total": "1.00xITEMs SUBTOTAL 11,000 TOTAL 11,000 ",
+        "width": 640,
+        "height": 960,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0038",
+      "sha256": "dd35000161810cd25c50933c3cca92507494f63248e74386c75fbb28618b3786",
+      "meta": {
+        "image_id": "cord_0038",
+        "source": "public",
+        "item": "Ptgs Eggtart Choco Melt",
+        "price": "12,000 11,000",
+        "qty": "1 1",
+        "total": "SUBTOTAL 23,000 DUE 23,000 CASH 50,000 C",
+        "width": 576,
+        "height": 864,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0047",
+      "sha256": "48243a55ee634439fa898131514e3cc733f83df3b7a5ec4ddfddd88ba7f99d7c",
+      "meta": {
+        "image_id": "cord_0047",
+        "source": "public",
+        "item": "CHEESE JOHN",
+        "price": "9.500,00 9.500,00",
+        "qty": "2005- x1",
+        "total": "Total Item: 1 Total. 9.500,00 Cash Tende",
+        "width": 432,
+        "height": 648,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0048",
+      "sha256": "7adb9915d1b3c13911f9aa9a999603ea523290a4611809024a157e18bbd7ee5b",
+      "meta": {
+        "image_id": "cord_0048",
+        "source": "public",
+        "item": "TWIST DONUT REDBEAN BREAD",
+        "price": "54,000 9,000",
+        "qty": "6 1",
+        "total": "TOTAL 63,000 CASH 70,000 CHANGE 7,000",
+        "width": 640,
+        "height": 960,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0056",
+      "sha256": "7f2bb71b961706ad05c8e55e5bd105bd11e0af932bc8908ad3297b1e3734a420",
+      "meta": {
+        "image_id": "cord_0056",
+        "source": "public",
+        "item": "Kroket Arem Arem",
+        "price": "@ 12.000 12.000 @ 12.000 24.000",
+        "qty": "1x 2x",
+        "total": "Subtotal Rp 36.000 Tax (10.0%) Rp 3.600 ",
+        "width": 453,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0065",
+      "sha256": "6ded2d0401278a27b235d993f42e896886d28f82df074ae60c9f9accd419b59b",
+      "meta": {
+        "image_id": "cord_0065",
+        "source": "public",
+        "item": "Bumbu Kaldu Ayam 1",
+        "price": "36000 36000",
+        "qty": "",
+        "total": "Sub Total 36000 Discount (0%) Tunai 5000",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0068",
+      "sha256": "255940ab18d9c9cc4cefea13eadd9b4906f1108de687606e600a9f71ee88210a",
+      "meta": {
+        "image_id": "cord_0068",
+        "source": "public",
+        "item": "Lemon Tea (L). Mike & Ike Original Mike & Berry Roti Keju Manis.",
+        "price": "25.000 28.000 28.000 7.000",
+        "qty": "1 1 1 1",
+        "total": "TOTAL 88,000 CASH 88.000 0 CHANGED",
+        "width": 640,
+        "height": 960,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0075",
+      "sha256": "9e31b9379ecc8bc3e4226485fa5ccc3ae8e12a0573b7b95dbba4d95c8459629d",
+      "meta": {
+        "image_id": "cord_0075",
+        "source": "public",
+        "item": "J.STB PROMO Y.B.BAT Y.BASO PROM",
+        "price": "17500 46000 27500",
+        "qty": "",
+        "total": "TOTAL 91000 CASH 91000",
+        "width": 720,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0104",
+      "sha256": "3a2456187ac52ba73bc3bc98893a71b2f06529fcb627b193540134b35d602519",
+      "meta": {
+        "image_id": "cord_0104",
+        "source": "public",
+        "item": "Peanut & Cheese",
+        "price": "13,636",
+        "qty": "1",
+        "total": "SubTotal: 13,636 PB1: 1,364 Total: 15,00",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0106",
+      "sha256": "75aa1ead3581918fb6d56caf3b107a01b31a2b24217040bd6c0503a6f9372b72",
+      "meta": {
+        "image_id": "cord_0106",
+        "source": "public",
+        "item": "SAM DA S00 MINERAL WATER TWIST DONUT",
+        "price": "16,000 18,000",
+        "qty": "1 2",
+        "total": "TOTAL 34,000 CASH 50,000 CHANGE 16,000",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0107",
+      "sha256": "e36760e25cdc6f55da60a40d32a83ee5ca76f31f36aa2a7f5915f10ae0f9488e",
+      "meta": {
+        "image_id": "cord_0107",
+        "source": "public",
+        "item": "SAM DA SOO MINERAL WATER",
+        "price": "32,000",
+        "qty": "2",
+        "total": "TOTAL 32,000 CASH 42,000 CHANGE 10,000",
+        "width": 540,
+        "height": 960,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0118",
+      "sha256": "d6881a1362356d7677e0834714c678117b320d55e995f39d9f1662711d08c316",
+      "meta": {
+        "image_id": "cord_0118",
+        "source": "public",
+        "item": "ICED TT",
+        "price": "20,000",
+        "qty": "",
+        "total": "TOTAL 20,000 CASH 50,000 CHANGE 30,000",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0122",
+      "sha256": "7e0cfb9829b6209a82adc25a3de938b9c9bff76e4a1c15f0bd81802cc3de0614",
+      "meta": {
+        "image_id": "cord_0122",
+        "source": "public",
+        "item": "Nutella Cheese",
+        "price": "27,272",
+        "qty": "1",
+        "total": "SubTotal: 27,272 PB1: 2,727 Total: 29,99",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0139",
+      "sha256": "5f5734e7c51d8ef2a60e57566cc37916a181144f3da70cbd6efaec8932639921",
+      "meta": {
+        "image_id": "cord_0139",
+        "source": "public",
+        "item": "TT",
+        "price": "@20,000 20,000",
+        "qty": "1",
+        "total": "TOTAL 20,000 CASH 50,000 CHANGE 30,000",
+        "width": 640,
+        "height": 960,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0159",
+      "sha256": "b8cc96b243e6281e1e9ac02171b9c5762b2a151775a8739024d1b90bfac1f023",
+      "meta": {
+        "image_id": "cord_0159",
+        "source": "public",
+        "item": "ALMOND CHOCO CREAM CHEESE",
+        "price": "28,000 28,000",
+        "qty": "1",
+        "total": "SUB TOTAL 28,000 GRAND TOTAL 28,000 CASH",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0160",
+      "sha256": "e831dbbbccaf28c7079a304470caf89491d29f1f7f337e180117d2c6ec569c37",
+      "meta": {
+        "image_id": "cord_0160",
+        "source": "public",
+        "item": "Viet Milk Coffee +L +Ice Viet Milk Coffee +lce +M",
+        "price": "29.000 25.000",
+        "qty": "1 1",
+        "total": "Subtotal 54.000 Total 54.000 56.000 Kemb",
+        "width": 432,
+        "height": 648,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0161",
+      "sha256": "d7e4b4742dc9b3cf24eacb9ebfeacfca0d4f8cf496af4f288389381f25793aaa",
+      "meta": {
+        "image_id": "cord_0161",
+        "source": "public",
+        "item": "Rice Organik 1pc Chicken OR",
+        "price": "6.818 15.909",
+        "qty": "1 1",
+        "total": "Sub Total 22,727 P.Rest 10 % 2.273 Total",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0163",
+      "sha256": "bd6b01f5105c0c89aa48caa353896e7c3dd461276c11d897294779517418b901",
+      "meta": {
+        "image_id": "cord_0163",
+        "source": "public",
+        "item": "Ice Kokofie",
+        "price": "20.000",
+        "qty": "1",
+        "total": "Subtotal 20.000 Total 20.000 CASH 100.00",
+        "width": 719,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0168",
+      "sha256": "612713e2c6f93a72cc206578a0f8bdff2417b7dfdaa36b1d88d84354925e7011",
+      "meta": {
+        "image_id": "cord_0168",
+        "source": "public",
+        "item": "MEGA CUP MEGA BBQ",
+        "price": "Rp 30,000",
+        "qty": "",
+        "total": "TL Rp 30,000 CASH 100,000 CG Rp 70,000",
+        "width": 640,
+        "height": 960,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0188",
+      "sha256": "eb0b746de40122066d5ed5322fbf4dba7a98a4bb5c652278b2d4f6bf540375a7",
+      "meta": {
+        "image_id": "cord_0188",
+        "source": "public",
+        "item": "ORIGINAL NO SALT",
+        "price": "12,000 12,000",
+        "qty": "1",
+        "total": "SUB TOTAL 12,000 GRAND TOTAL 12,000 IDR ",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0194",
+      "sha256": "59e0883a800340aac8a4abbc8e52e97d6067cc0a35f7f8bab6c4abc1dd0bdafa",
+      "meta": {
+        "image_id": "cord_0194",
+        "source": "public",
+        "item": "ZAI.Milk Choco Egg Avenger60gr ZAI.Milk Choco Egg Frozen 60gr",
+        "price": "53,636.00 53,636.00 53,636.00 53,636.00",
+        "qty": "1 1",
+        "total": "TOTAL 107,272.00 DISCOUNT 0.00 TAX 10,72",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0196",
+      "sha256": "e122de49f2e77da50d0b9e4119254320d769f84cca64de970a7d54ed03e1aba2",
+      "meta": {
+        "image_id": "cord_0196",
+        "source": "public",
+        "item": "CHEESE JOHN",
+        "price": "9.500,00 9.500,00",
+        "qty": "2005- x1",
+        "total": "Total Item: 1 Total. 9.500,00 Tendered: ",
+        "width": 432,
+        "height": 648,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0201",
+      "sha256": "3166cf38fc92c014909a9ef646d954f0fc3a7342767cd6ac9655cae9e8e8f854",
+      "meta": {
+        "image_id": "cord_0201",
+        "source": "public",
+        "item": "FA-Cookies Mix 200 gr FA-Polycello Bag 200 gr",
+        "price": "80,000.00 80,000.00 0.00 0.00",
+        "qty": "1 1",
+        "total": "TOTAL 80,000.00 DISCOUNT 0.00 TAX 8,000.",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0205",
+      "sha256": "ac464c1780249f06e14b4e00cd909ff7cd7d83d241663389edf268a9bf0ac6c7",
+      "meta": {
+        "image_id": "cord_0205",
+        "source": "public",
+        "item": "Mineral Water (S) Pocky Chocolate Nerds Strw Grape Nerds Trop Punch Nerds Watermelon",
+        "price": "15.000 20.000 42.000 42.000 42.000",
+        "qty": "1 1 1 1 1",
+        "total": "TOTAL 161.000 CASH 161.000 CHANGED 0",
+        "width": 576,
+        "height": 864,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0216",
+      "sha256": "88dcdc2d75e9f503b2a3a8fd74ebe6b300acec8a3dbbf89cba6cd25dbd94a190",
+      "meta": {
+        "image_id": "cord_0216",
+        "source": "public",
+        "item": "ICED CM",
+        "price": "22,000",
+        "qty": "",
+        "total": "CASH 22,000",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0218",
+      "sha256": "91d1309939fe23a4fded4734b25f948b686286c52ed301baa302aa409694ebd2",
+      "meta": {
+        "image_id": "cord_0218",
+        "source": "public",
+        "item": "BLACK PEPPER MEATBALL GREEN TEA WITH CRUMBLE EARL GREY MILK TEA ORIGINAL BREWED TEA",
+        "price": "76,500 56,000 57,000 23,000",
+        "qty": "1 1 1 1",
+        "total": "SUBTTL 212,500 SVC CHG 6% 12,750 PB1 10%",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0219",
+      "sha256": "a85b7b0142e52d885f9c92bfc94cbd728383d757c9b2039ce01331da83f652f5",
+      "meta": {
+        "image_id": "cord_0219",
+        "source": "public",
+        "item": "HOME CHARGER+KABEL 138 IP5 TS C",
+        "price": "130.000,00 130.000,00",
+        "qty": "0613800221 1,000",
+        "total": "Total: 130.000,00 Bayar: 130.000,00 Kemb",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0220",
+      "sha256": "25d9f8c0739a57ce9485bb3d72aa770802e22794a963f191f2890ab77f7b594c",
+      "meta": {
+        "image_id": "cord_0220",
+        "source": "public",
+        "item": "Jamur Crispy Nasi Putih Sambel Kecap Es Teh",
+        "price": "13.500 27.000 7.000 14.000 4.500 9.000 7",
+        "qty": "2 2 2 2",
+        "total": "Subtotal Rp 65.000 PB1 ( 10%) Rp 6.500 S",
+        "width": 454,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0221",
+      "sha256": "249e390e2650b4936b350b74808b86f9857325470f4690940ce40b24d3bdea70",
+      "meta": {
+        "image_id": "cord_0221",
+        "source": "public",
+        "item": "MANUKA HONEY",
+        "price": "385,000 10% %- -38,500",
+        "qty": "",
+        "total": "TL 346,500 CASH 346,500",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0225",
+      "sha256": "3c3b0ae31cbec6a7d67954766d70c4d46c8e88e9fb3bb8c4281c24a436cc51ab",
+      "meta": {
+        "image_id": "cord_0225",
+        "source": "public",
+        "item": "IKAN GURAME MED SOP IKAN CUMI GR JUNJAN =*MEDIUM*= CUMI GR TEPUNG =*MEDIUM*= AGSIO TH PC JMR =*MEDIUM*= POCAI BWG PUTIH ",
+        "price": "158,000 129,000 129,000 147,000 90,000 1",
+        "qty": "1 1 1 1 1 1 6 3 1 2 1",
+        "total": "FOOD 797,000 BEVERAGES 83,000 OTHERS 60,",
+        "width": 720,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0226",
+      "sha256": "629dbee952a123063703407d2a306aae6935ac0818acad73bad6d29fa4da866a",
+      "meta": {
+        "image_id": "cord_0226",
+        "source": "public",
+        "item": "PAKET CHICKEN 4 KOREAN COLD TEA",
+        "price": "29,000 29,000 9,000 9,000",
+        "qty": "1 1",
+        "total": "Subtotal 38,000 Services 1,900 Tax 3,990",
+        "width": 576,
+        "height": 864,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0232",
+      "sha256": "363d707cc0e359384e45f6ad19609a0d8b86a2a051b19fdc76d1a8f3dda3263d",
+      "meta": {
+        "image_id": "cord_0232",
+        "source": "public",
+        "item": "KFC Winger HC",
+        "price": "20,000",
+        "qty": "1",
+        "total": "Sub Total 20,000 Dasar Pengenaan Pajak 2",
+        "width": 540,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0242",
+      "sha256": "393bb71faecb4504051d9bbed18aa704f8051154914e4be51eb638e8f3b5f0be",
+      "meta": {
+        "image_id": "cord_0242",
+        "source": "public",
+        "item": "H COUPLE SEA",
+        "price": "70,000",
+        "qty": "",
+        "total": "TL 70,000 CASH 70,000",
+        "width": 719,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0249",
+      "sha256": "561409e0e83df19c243d1d8404e31f16b62a3e4d987c21723edacb85ee3e99cd",
+      "meta": {
+        "image_id": "cord_0249",
+        "source": "public",
+        "item": "CHO MOUSSE GRAPE JELLY",
+        "price": "20,000 13,000",
+        "qty": "",
+        "total": "SUBTOTAL 30,000 TAX 10% 3,000 TL 33,000 ",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0251",
+      "sha256": "b744656d1c1a834b10647ed28e6c39ec00221d5958b43f1fec448c7d3bd5f583",
+      "meta": {
+        "image_id": "cord_0251",
+        "source": "public",
+        "item": "Sesame Toast",
+        "price": "22,500 22,500",
+        "qty": "1",
+        "total": "Sub Total 22,500 GRAND TOTAL 22,500 CASH",
+        "width": 719,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0273",
+      "sha256": "d04983e02f011cc661fd19bf41779a2bb5d6a9bc9d0ef1574e5505af77addebb",
+      "meta": {
+        "image_id": "cord_0273",
+        "source": "public",
+        "item": "CRISPY CHOCO",
+        "price": "14,000",
+        "qty": "",
+        "total": "TL 14,000 CASH 20,000 CG 6,000",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0286",
+      "sha256": "b659071e615ea9b401944773226c5f92b174e16386f89db6f91c1c28fea0c841",
+      "meta": {
+        "image_id": "cord_0286",
+        "source": "public",
+        "item": "ISI CAMPUR AQUA BOTOL",
+        "price": "43.636 43.636 9.000 9.000",
+        "qty": "1 1",
+        "total": "TOTAL 52.636 TAX 10.00 % 5.264 GRAND TOT",
+        "width": 540,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0287",
+      "sha256": "5e63a194189c12f4681cae86b817fef6dff2825b9cf75ac9963475fe29bcdd39",
+      "meta": {
+        "image_id": "cord_0287",
+        "source": "public",
+        "item": "1216 DPR BATB SD ENCHANTED ROS 1216 GGM 12\" TTN HERO YONDU 0217 GGM 12\" TITAN HERO GAMORA",
+        "price": "164700.00 164700.00 74700.00 74700.00 74",
+        "qty": "DPHB9169 1 AVSC0312 1 AVSC2769 1",
+        "total": "GROSS TOTAL: 314100.00 NET TOTAL: 314100",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0288",
+      "sha256": "76544cc698f99ecc60acad0e6e0dfef33e27b37c401f82258b2f22a3b3a4bd98",
+      "meta": {
+        "image_id": "cord_0288",
+        "source": "public",
+        "item": "ORIGINAL APPLE CINN",
+        "price": "12,000 13,000",
+        "qty": "",
+        "total": "TL 25,000 CASH 25,000",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0292",
+      "sha256": "1701e6a1e1945b15cbd3e5a284ce43fbaa3985dd40c2ed77b2b7b3e8482bbdeb",
+      "meta": {
+        "image_id": "cord_0292",
+        "source": "public",
+        "item": "WACOM BAMBOO PEN",
+        "price": "975,000.00 975,000.00",
+        "qty": "043026001 1",
+        "total": "Total 975,000.00 Total Qty 1",
+        "width": 820,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0308",
+      "sha256": "9a86c12c944291090b894d6dd25d5ebfff93c115485c0b8f06ca2b352da75b7e",
+      "meta": {
+        "image_id": "cord_0308",
+        "source": "public",
+        "item": "SPICY WOSAM R",
+        "price": "33,636",
+        "qty": "1",
+        "total": "Subtotal 33,636 Tax 3,364 Total 37,000",
+        "width": 719,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0317",
+      "sha256": "5b5d86d7ecf2be3c5b00064bc3be3129f68e7af5f00f0409cc4e4de952babacc",
+      "meta": {
+        "image_id": "cord_0317",
+        "source": "public",
+        "item": "MANUKA HONEY",
+        "price": "385,000 770,000",
+        "qty": "2X",
+        "total": "TL 770,000 CASH 770,000",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0340",
+      "sha256": "1321f2c57f3302889b2a8ca36b44c069dbafb7051289770476ef22c5f8f1ea4f",
+      "meta": {
+        "image_id": "cord_0340",
+        "source": "public",
+        "item": "1001-Choco Bun 4005-Maple glazed 6002-Plastic Bag Medium",
+        "price": "22.000 22.000 25.000 25.000 0 0",
+        "qty": "x1 x1 x1",
+        "total": "Total Item: 3 Total. 47.000 Cash Tendere",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0352",
+      "sha256": "071042820d3d19d2dbe623a1ff0a5df0eea6d291b26f08f8e98f351f9b7e28ee",
+      "meta": {
+        "image_id": "cord_0352",
+        "source": "public",
+        "item": "Hokkaido",
+        "price": "14,000",
+        "qty": "1",
+        "total": "SUBTOTAL 14.000 DUE 14,000 BCA: 14,000 T",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0357",
+      "sha256": "a1cdb945ae5845717ffedbb6ab187c306a5d8fc2637a1e58f9ef37d0753e5b96",
+      "meta": {
+        "image_id": "cord_0357",
+        "source": "public",
+        "item": "- Gyro Platter Large",
+        "price": "72,727",
+        "qty": "",
+        "total": "Subtotal 72,727 PB1-TAX Tax 7,273 For He",
+        "width": 453,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0361",
+      "sha256": "8a89b472192d63b5ce476ffd23f29a50b136dce0a229993d3be7666085a23436",
+      "meta": {
+        "image_id": "cord_0361",
+        "source": "public",
+        "item": "Dom Cha Vire Sls P J Cotes du",
+        "price": "155.000 155.000 105,000 210.000",
+        "qty": "1x 2x",
+        "total": "Subtotal 365,000 Discount 20.00% 73.000 ",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0398",
+      "sha256": "5d673807706f6caee559b9efdca41533a9b9ffba146d42c4c5b00a7cf7d7204c",
+      "meta": {
+        "image_id": "cord_0398",
+        "source": "public",
+        "item": "AMBUSH DBL CHS BURG AMBUSH CHS BURGER",
+        "price": "99,000.00 22,000.00",
+        "qty": "6 2",
+        "total": "SUB-TOTAL 121,000.00 TAX INCLUDED 11,000",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0402",
+      "sha256": "c100bcc704efa9bd8e194ed39d0be6cb7c6de8667018fde21638acedf9b9992f",
+      "meta": {
+        "image_id": "cord_0402",
+        "source": "public",
+        "item": "CIRENG PANDAWA",
+        "price": "26,818",
+        "qty": "1",
+        "total": "Subtotal 26,818 Pb1 2,681 Total 29,500 C",
+        "width": 719,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0409",
+      "sha256": "40903db8d4ec3c64f0033befe72e0646f9b42307ab10adb6aa8d39df6c8fd90d",
+      "meta": {
+        "image_id": "cord_0409",
+        "source": "public",
+        "item": "ROTI \"0\" SHOPPING BAG ROTI'O' 370/",
+        "price": "10.000 30.000 0 0",
+        "qty": "3 x 1 x",
+        "total": "SUBTOTAL 30.000 4 PCS DISCOUNT 0) ROUNDE",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0415",
+      "sha256": "d6e3eda978bca6f6a556a6ebe9c1310324528ece78f6dc45879d16b903e098db",
+      "meta": {
+        "image_id": "cord_0415",
+        "source": "public",
+        "item": "THAI TEA",
+        "price": "22,000",
+        "qty": "",
+        "total": "CASH 22,000",
+        "width": 576,
+        "height": 864,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0418",
+      "sha256": "a9b48f82ca40ca4e4ce979cd6c67f8afe4c9ace683320756b53070ef0ed335e3",
+      "meta": {
+        "image_id": "cord_0418",
+        "source": "public",
+        "item": "VANBALL",
+        "price": "@9000 9,000",
+        "qty": "1X",
+        "total": "1.00xITEMs SUBTOTAL 9,000 TOTAL 9,000 CA",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0420",
+      "sha256": "b50797bb40ba593434288ffe4a9c51f7b3fb3d9c9e0c1a639a341c2f1cd6835d",
+      "meta": {
+        "image_id": "cord_0420",
+        "source": "public",
+        "item": "SINGLE Cone Strawberry Cheese Run Raisin",
+        "price": "76,364",
+        "qty": "2",
+        "total": "SUBTOTAL 76.364 SVO CHG 4,200 PB1 8.056 ",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0421",
+      "sha256": "59fab527635fda4ec6b5995721ee81ed17119313bce08cae8446c7a91cb7cca2",
+      "meta": {
+        "image_id": "cord_0421",
+        "source": "public",
+        "item": "Mineral Water (S) Lemon Tea (L)",
+        "price": "10.000 25.000",
+        "qty": "1 1",
+        "total": "TOTAL 35.000 CASH 50.000 CHANGED 15.000",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0434",
+      "sha256": "3c79c3a4e6d934a6a85bbb6be9f8f35085c98ec4ac0f51dcba774631d076e4c2",
+      "meta": {
+        "image_id": "cord_0434",
+        "source": "public",
+        "item": "NESTLE 600 M1",
+        "price": "9,500",
+        "qty": "1.00x",
+        "total": "SUBTOTAL 9,500 TAX 10% 950 TOTAL 10,450 ",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0442",
+      "sha256": "b068451b064b49bc0fb8d4b61c11b657615f60751f333048b09bcd2724a33909",
+      "meta": {
+        "image_id": "cord_0442",
+        "source": "public",
+        "item": "BULGOGI SET",
+        "price": "45,000",
+        "qty": "1",
+        "total": "Subtotal 45,000 Tax 4,500 Total 49,500",
+        "width": 720,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0489",
+      "sha256": "3720df0f1db1e2326b2021334a60af72b5ed09ef536ddf33de3ef97ebd6e5c38",
+      "meta": {
+        "image_id": "cord_0489",
+        "source": "public",
+        "item": "Peach Iced Tea Mango Mint Iced Tea Nannys Customer Fries Robert Olio Mushroom Spaghetti Emily's Shrimp Scampi Fettucine",
+        "price": "35.000 35.000 45.000 59.000 69.000",
+        "qty": "1 1 1 1 1",
+        "total": "Sub Total 243.000 Discount (0) Service 1",
+        "width": 720,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0491",
+      "sha256": "4dd035764864f6bcba125898f807e1c06ba26c105987856ee3fca68e47f5bc44",
+      "meta": {
+        "image_id": "cord_0491",
+        "source": "public",
+        "item": "ES KOPI SUSU",
+        "price": "72.000",
+        "qty": "4",
+        "total": "Total 72.000 Kembali 0",
+        "width": 719,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0494",
+      "sha256": "296ae2eb6514ded6ffeae7fe226297a43d2fd177349bd818bb7575b22919adfb",
+      "meta": {
+        "image_id": "cord_0494",
+        "source": "public",
+        "item": "1001-Choco Bun 6001-Plastic Bag Small",
+        "price": "22.000 22.000 0 0",
+        "qty": "x1 x1",
+        "total": "Total Item: 2 Total. 22.000 Cash Tendere",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0495",
+      "sha256": "caf0fc172a0bdc93094a5fc5108796a8544e9a3b76e1f3cb034f8713c37c2095",
+      "meta": {
+        "image_id": "cord_0495",
+        "source": "public",
+        "item": "CK.MANTAP A CHEESE B TAKE AWAY",
+        "price": "25,455 25,455 20,455 40,909 909 909",
+        "qty": "1 2 1",
+        "total": "Sub Total 67,273 PAJAK RESTORAN 10% 6,72",
+        "width": 576,
+        "height": 864,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0504",
+      "sha256": "ec20353bfbcaeb02fec9d4b81e028a3d42d3ccf228769d8f1fd3c5197ccc0379",
+      "meta": {
+        "image_id": "cord_0504",
+        "source": "public",
+        "item": "Pecel Pincuk Tahu Bacem Tempe Bacem Empal Peyek Parcel",
+        "price": "Rp. 127.270 12.727 Rp. 15.910 3.182 Rp. ",
+        "qty": "10 5 5 2 1",
+        "total": "SubTotal Rp. 209.999 Total Rp. 209.999 P",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0512",
+      "sha256": "6d7f7f0e8612e221c443148252cf61fd3b785172869bdf5da054b11000bc19e4",
+      "meta": {
+        "image_id": "cord_0512",
+        "source": "public",
+        "item": "CHICKEN PICATTA JAVA TEA",
+        "price": "46,363 46,363 11,363 11,363",
+        "qty": "1 1",
+        "total": "Jumlah Item 2 Sub Total 57,726 Pajak Res",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0515",
+      "sha256": "1869d150bd1f9757a6aa412a23a94974cee7ae73fd4faf0f183a0cb025d0e781",
+      "meta": {
+        "image_id": "cord_0515",
+        "source": "public",
+        "item": "HOME CHARGER+KABEL 138 IP5 TS C",
+        "price": "130.000,00 130.000,00",
+        "qty": "0613800221 1,000",
+        "total": "Total: 130.000,00 Bayar: 130.000,00 Kemb",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0528",
+      "sha256": "d2cac01ace989608914591d7edc9886ba4dbf01e036b78890043bd6450a7b46c",
+      "meta": {
+        "image_id": "cord_0528",
+        "source": "public",
+        "item": "Kopi Susu R",
+        "price": "19.000",
+        "qty": "1",
+        "total": "Subtotal 19.000 Total 19.000 DEBIT 19.00",
+        "width": 228,
+        "height": 658,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0532",
+      "sha256": "08304496b6acc5c998074e7869d1c8cc705e4b208b91eb8099706bbce8a15548",
+      "meta": {
+        "image_id": "cord_0532",
+        "source": "public",
+        "item": "THAI ICETEA ICE GREENTEA",
+        "price": "20,000 22,000",
+        "qty": "",
+        "total": "TL 42,000 CASH 50,000 CG 8,000",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0533",
+      "sha256": "fd7e56f32a316761935ce739714b5c0df43c4495e7122d2896afaa7caa526261",
+      "meta": {
+        "image_id": "cord_0533",
+        "source": "public",
+        "item": "CHIKATSU BEN BOX T. O OCHA",
+        "price": "20,000 200,000 1,000 10,000 4,000 40,000",
+        "qty": "10X 10X 10X",
+        "total": "TA1 250,000 TX1 25,000 TL 275,000 CASH 3",
+        "width": 719,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0544",
+      "sha256": "ff2ddebd5aae5bf41e55c33867e10a14f13acce27c60d808eb89286fb4b4f03c",
+      "meta": {
+        "image_id": "cord_0544",
+        "source": "public",
+        "item": "",
+        "price": "17,000 17,000",
+        "qty": "TRIPPLE CHEESE 1",
+        "total": "TOTAL 17,000 TOTAL 17,000 DUE 0",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0549",
+      "sha256": "07b0b41213047c5c76a15678c9396082bc7c4bb92b1812b98e3e8414995404ca",
+      "meta": {
+        "image_id": "cord_0549",
+        "source": "public",
+        "item": "GoFood Beragam - ICE LAT TE ES KOPI SUSU",
+        "price": "13.500 18.000",
+        "qty": "1 1",
+        "total": "Total 31.500 Kembali 0",
+        "width": 466,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0551",
+      "sha256": "7853c96d50bc10a9c2339b12b825c52f2fba7122709c78473c7e6ef79b46dbba",
+      "meta": {
+        "image_id": "cord_0551",
+        "source": "public",
+        "item": "NESTLE 600 M1",
+        "price": "9,500",
+        "qty": "1.00xITEMS",
+        "total": "SUBTOTAL 9,500 TAX 10% 950 TOTAL 10,450 ",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0559",
+      "sha256": "954ab0bd247ae96cabbbcd03965f660eb9da566150fa97cd8e3ff5eebdf9339b",
+      "meta": {
+        "image_id": "cord_0559",
+        "source": "public",
+        "item": "Milo",
+        "price": "14,000",
+        "qty": "1",
+        "total": "SUBTOTAL 14,000 TOTAL 14,000 CASH 14.000",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0565",
+      "sha256": "c3671497fa90e80844a7537e199126d5ae4a5397f5f1b90fe473124c04d0a256",
+      "meta": {
+        "image_id": "cord_0565",
+        "source": "public",
+        "item": "CHOCO CROSSIANT",
+        "price": "13,000",
+        "qty": "1",
+        "total": "TOTAL 13,000 CASH 50,000 CHANGE 37,000",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0568",
+      "sha256": "f48f181c9362f1c32cff0a3a33549fdd50f91db7c6aa47026bcc07cf17e4857b",
+      "meta": {
+        "image_id": "cord_0568",
+        "source": "public",
+        "item": "2005-CHEESE JOHN",
+        "price": "9.500,00 9.500,00",
+        "qty": "x1",
+        "total": "Total Item: 1 Total. 9.500,00 Cash Tende",
+        "width": 432,
+        "height": 648,
+        "light": "dim",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0575",
+      "sha256": "cdabf2d109c6a07b8d86fe8c6675f92bbcf21d0a26b03db0a20fe583283d7d0b",
+      "meta": {
+        "image_id": "cord_0575",
+        "source": "public",
+        "item": "1517-ROTI KENTANG KEJU MANIS 1009-ROTI KELAPA 1439-TUNA CHEESE WHEAT SANDWICH 1244-PLASTIK TENTENGAN SEDANG",
+        "price": "23.500,00 23.500,00 8.000,00 24.000,00 1",
+        "qty": "x1 x3 x1 x1",
+        "total": "Total Item: 6 Total. 62.000,00 Cash Tend",
+        "width": 640,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0576",
+      "sha256": "eeb5b32a6ba5c80d3391b5bf4c8844d9edb5f5990c4fb961897183f7fd31a127",
+      "meta": {
+        "image_id": "cord_0576",
+        "source": "public",
+        "item": "SUSHI SALMON SALAD DRESSING THOUSAND ISLAND LEMONADE SHRIMP SATSUMA SHITAKE SKEWER SPICY TEMPURA SAUCE SHOYU SUSHI YAMAS",
+        "price": "65,000.00 65,000.00 3,500.00 3,500.00 8,",
+        "qty": "1.00 1.00 2.00 1.00 1.00 1.00 10.00 1.00",
+        "total": "Subtotal 178,500.00 Tax 17,850.00 Total ",
+        "width": 540,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0582",
+      "sha256": "36c3962156b7453f1b4f9b5dc80f5acddbd913e20c068b58a22998b5fa7018cc",
+      "meta": {
+        "image_id": "cord_0582",
+        "source": "public",
+        "item": "RTD Lemongrass Aloe",
+        "price": "15000 15000",
+        "qty": "1",
+        "total": "Sub Total 15000 Discount (0%) Tunai 1500",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0584",
+      "sha256": "a7f9c48eb15d50a1b24e6bfa7dea92addbbe20a55ebbe064655b02022b8f7c48",
+      "meta": {
+        "image_id": "cord_0584",
+        "source": "public",
+        "item": "[MD] SOFT STEAMED CHOCOCA [MD] SOFT STEAMED CHEESEC [MD] MINI CASTELLA ORIGIN REDBEAN BREAD",
+        "price": "10,000 10,000 11,000 18,000",
+        "qty": "1 1 1 2",
+        "total": "TOTAL 49,000 CASH 100,000 CHANGE 51,000",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0594",
+      "sha256": "2b158b7b734c69df8b46e8f4bdd010691a77310a500e6f0b427de3cee94a40f6",
+      "meta": {
+        "image_id": "cord_0594",
+        "source": "public",
+        "item": "ORI SLMN",
+        "price": "49,000",
+        "qty": "",
+        "total": "TL 49,000 CASH 100,000 CG 51,000",
+        "width": 720,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0604",
+      "sha256": "858f1db2deea2c98922468e2caeac047134f98113f0d1154947f53c839b5bcee",
+      "meta": {
+        "image_id": "cord_0604",
+        "source": "public",
+        "item": "Produk Pertamax",
+        "price": "Harga/L Rp. 9,850 Jml Rupiah Rp. 217,685",
+        "qty": "Jml Liter 22.10",
+        "total": "",
+        "width": 540,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0609",
+      "sha256": "63ccc45c1b6336cd9dde1866692a97020b9cfe80b0ceb9bea0bf5bcc6b1077d8",
+      "meta": {
+        "image_id": "cord_0609",
+        "source": "public",
+        "item": "Combo 1",
+        "price": "30,000",
+        "qty": "1",
+        "total": "TOTAL 30.000 CASH 50.000 CHANGED 20.000",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0610",
+      "sha256": "6408167849d2a0e75d20e9492cdc985314727f4c20f890fbc489e0a04f8edebb",
+      "meta": {
+        "image_id": "cord_0610",
+        "source": "public",
+        "item": "ZUPPA SOUP CHILLY N'CHEESE BEEF CHEDDAR PO MINERAL WATER",
+        "price": "28,600 33,000 36,300 6.600",
+        "qty": "05130000 04010000 04080000 13100000",
+        "total": "Total 104.500 CASH 105,000 CHANGE 500",
+        "width": 640,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0613",
+      "sha256": "baa45ee79f7e8134a05a605ecf49b8bb96a98294c5c7a210d7f907c7a5e12852",
+      "meta": {
+        "image_id": "cord_0613",
+        "source": "public",
+        "item": "TROPICAL PUNCH SOUP 50% SALAD BAR 50%",
+        "price": "30,000 7,273 17,273",
+        "qty": "1 1 1",
+        "total": "SUBTOTAL 54,546 TAX 5,454 TOTAL 60,000",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0626",
+      "sha256": "599171736ab4bc63347ed0e95bdf738b7e582d75b82207f8dfe494cf2e4d04bf",
+      "meta": {
+        "image_id": "cord_0626",
+        "source": "public",
+        "item": "Salted Egg Chicken",
+        "price": "22,727",
+        "qty": "1",
+        "total": "Subtotal: 22,727 PB1: 2,273 Total: 25,00",
+        "width": 720,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0629",
+      "sha256": "9c3f585b66266be6f0eb7e510687574f17fedcb16cef51f59e1d922bada95602",
+      "meta": {
+        "image_id": "cord_0629",
+        "source": "public",
+        "item": "Es Kopi Susu",
+        "price": "@15.000 15.000",
+        "qty": "1x",
+        "total": "Subtotal 15.000 Total 15.000",
+        "width": 522,
+        "height": 646,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0635",
+      "sha256": "64dafa7c4fdd8b92a0185ed83350d841685d7dc80c629594a3c13e4edd87a5ad",
+      "meta": {
+        "image_id": "cord_0635",
+        "source": "public",
+        "item": "OCHA COLD ABURA SOBA CHK",
+        "price": "7,273 40,909",
+        "qty": "1 1",
+        "total": "SUBTTL 48,182 Pb1 10% 4,818 TOTAL 53,000",
+        "width": 720,
+        "height": 959,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0651",
+      "sha256": "590a7c27a42fac005a193aa8f1661a4278a2955aad9f3f0152313f4a3f604e2e",
+      "meta": {
+        "image_id": "cord_0651",
+        "source": "public",
+        "item": "TONGSENG SAPI",
+        "price": "28.000 28.000",
+        "qty": "1",
+        "total": "CASH 28.000",
+        "width": 719,
+        "height": 960,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0654",
+      "sha256": "6fc6d8bf11fb47762bf81200069c2061f8a96d8873a7428114641a46a54bc343",
+      "meta": {
+        "image_id": "cord_0654",
+        "source": "public",
+        "item": "XXI Java Tea Spc Popcorn Sweet (S)",
+        "price": "25.000 30.000",
+        "qty": "1 1",
+        "total": "TOTAL 55.000 CASH 100.000 CHANGED 45.000",
+        "width": 630,
+        "height": 960,
+        "light": "bright",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0671",
+      "sha256": "d7a3da780dd4b54ebdeaefd3d9044b3e1ec8272128e037dc0ec145ea31fb8c83",
+      "meta": {
+        "image_id": "cord_0671",
+        "source": "public",
+        "item": "BREAD BOX M PEACH PASTRY",
+        "price": "4,000 51,000",
+        "qty": "1 3",
+        "total": "TOTAL 55,000 CARD 55,000",
+        "width": 576,
+        "height": 864,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0682",
+      "sha256": "ce47397578781be9be60c7067f2f7107e6d9d1d584473180422c767f5d54fc4a",
+      "meta": {
+        "image_id": "cord_0682",
+        "source": "public",
+        "item": "DL+GA+FF+R+2RB UP Drink 16 UP Orange 16",
+        "price": "88.000 88.000 0 0 2.000 2.000",
+        "qty": "1 1",
+        "total": "3 Total CARD2 90.000",
+        "width": 719,
+        "height": 960,
+        "light": "normal",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "none"
+      }
+    },
+    {
+      "id": "cord_0685",
+      "sha256": "496b489d8fc1a6a60eee9c780d3f180f2fa6d2e8035afbcdc92b8821d5f7b54f",
+      "meta": {
+        "image_id": "cord_0685",
+        "source": "public",
+        "item": "CHOCO CROSSIANT",
+        "price": "13,000",
+        "qty": "1",
+        "total": "TOTAL 13,000 CASH 50,000 CHANGE 37,000",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    },
+    {
+      "id": "cord_0698",
+      "sha256": "5f961429ef3bd73d498fed0b292e6966722d5e5f49aff0f04e9fb09c9c1dc498",
+      "meta": {
+        "image_id": "cord_0698",
+        "source": "public",
+        "item": "B16COKSER",
+        "price": "125,000",
+        "qty": "1",
+        "total": "TL 125,000 CASH 125,000",
+        "width": 576,
+        "height": 864,
+        "light": "glare",
+        "angle": 0,
+        "background": "thermal",
+        "hard_type": "boxshift"
+      }
+    }
+  ]
+}

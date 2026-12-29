@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>文档识别闭环 - 在线演示</title>
+<style>
+  body{font-family:"Microsoft YaHei",sans-serif;background:#f4f6f9;margin:0;padding:24px;color:#222}
+  .wrap{max-width:1080px;margin:auto}
+  h1{font-size:22px;border-left:4px solid #2b6cb0;padding-left:12px}
+  .card{background:#fff;border-radius:8px;padding:18px;margin-bottom:16px;box-shadow:0 1px 4px #d0d5dd}
+  .row{display:flex;gap:18px;flex-wrap:wrap}
+  .col{flex:1;min-width:320px}
+  button{background:#2b6cb0;color:#fff;border:0;border-radius:5px;padding:8px 16px;cursor:pointer;font-size:14px}
+  button:hover{background:#2c5282}
+  button.warn{background:#c05621}
+  select,input,textarea{font-family:inherit;padding:6px 8px;border:1px solid #cbd5e0;border-radius:4px}
+  #canvas{border:1px solid #e2e8f0;max-width:100%}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{border-bottom:1px solid #edf2f7;padding:6px;text-align:left}
+  .tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#ebf8ff;color:#2b6cb0;margin-right:4px}
+  .badge{background:#fef3c7;color:#92400e;padding:3px 10px;border-radius:12px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>数据闭环驱动的文档识别系统 · 在线演示</h1>
+  <div class="card">
+    <div class="row">
+      <div>
+        <label>模型版本：</label><select id="version"></select>
+        <button onclick="switchVersion()">切换/回滚</button>
+        <span class="badge" id="curver"></span>
+      </div>
+      <div>
+        <input type="file" id="file" accept="image/*">
+        <button onclick="recognize()">识别</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col card">
+      <h3>识别结果（检测框 + OCR 文本）</h3>
+      <canvas id="canvas" width="480" height="640"></canvas>
+      <div id="dets"></div>
+    </div>
+    <div class="col card">
+      <h3>人类反馈</h3>
+      <p>
+        <label><input type="radio" name="mark" value="正确"> 正确</label>
+        <label><input type="radio" name="mark" value="有误" checked> 有误</label>
+      </p>
+      <p>错误类型：
+        <select id="errtype">
+          <option>漏检</option><option>错框</option><option>错字</option><option>其他</option>
+        </select>
+      </p>
+      <p>改正文本（可选）：<br><input id="corrected" style="width:95%" placeholder="输入正确文字"></p>
+      <button onclick="submitFeedback()">上报并回流标注队列</button>
+      <button class="warn" onclick="location.reload()">刷新统计</button>
+      <p id="fbmsg"></p>
+      <hr>
+      <h3>待处理统计</h3>
+      <div id="stats"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const API='';
+let lastResult=null, lastImageB64=null;
+
+async function loadVersions(){
+  const d=await (await fetch(API+'/api/version')).json();
+  const sel=document.getElementById('version');
+  sel.innerHTML=d.available.map(v=>`<option ${v===d.current?'selected':''}>${v}</option>`).join('');
+  document.getElementById('curver').textContent='当前：'+d.current;
+}
+async function switchVersion(){
+  const v=document.getElementById('version').value;
+  await fetch(API+'/api/switch',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({version:v})});
+  document.getElementById('curver').textContent='当前：'+v;
+}
+
+async function recognize(){
+  const f=document.getElementById('file').files[0];
+  if(!f){alert('请先选择图片');return;}
+  const fd=new FormData();fd.append('file',f);
+  const v=document.getElementById('version').value;
+  const r=await fetch(`${API}/api/recognize?version=${v}`,{method:'POST',body:fd});
+  const d=await r.json();lastResult=d;lastImageB64=d.image_b64;
+  // 绘制检测框
+  const cv=document.getElementById('canvas'), ctx=cv.getContext('2d');
+  const img=new Image();
+  img.onload=()=>{
+    cv.width=img.width;cv.height=img.height;
+    ctx.drawImage(img,0,0);
+    (d.detections||[]).forEach((x,i)=>{
+      ctx.strokeStyle=['#e53e3e','#38a169','#3182ce','#d69e2e'][i%4];ctx.lineWidth=2;
+      ctx.strokeRect(...x.box);
+      ctx.fillStyle=ctx.strokeStyle;ctx.font='14px sans-serif';
+      ctx.fillText(`${x.cls} ${x.conf}`,x.box[0],x.box[1]-4);
+    });
+  };
+  img.src='data:image/jpeg;base64,'+d.image_b64;
+  document.getElementById('dets').innerHTML='<table><tr><th>类别</th><th>置信度</th><th>OCR 文本</th></tr>'+
+    (d.detections||[]).map(x=>`<tr><td><span class="tag">${x.cls}</span></td><td>${x.conf}</td><td>${x.text||'—'}</td></tr>`).join('')+'</table>';
+  document.getElementById('dets').innerHTML+=`<p>时延：${d.latency_ms} ms ｜ 版本：${d.version}</p>`;
+}
+
+async function submitFeedback(){
+  if(!lastResult){alert('请先识别');return;}
+  const mark=document.querySelector('input[name=mark]:checked').value;
+  const body={image_id:lastResult.image_id,prediction:lastResult.detections,mark,
+    error_type:document.getElementById('errtype').value,
+    corrected_text:document.getElementById('corrected').value};
+  const r=await (await fetch(API+'/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})).json();
+  document.getElementById('fbmsg').textContent=r.dedup?'已去重合并，队列任务数：'+r.queue_size:'回流任务已生成：'+r.task_id;
+  loadStats();
+}
+async function loadStats(){
+  const d=await (await fetch(API+'/api/stats')).json();
+  document.getElementById('stats').innerHTML=
+    `<p>待处理：<b style="color:#c05621">${d.pending}</b> ｜ 累计上报：${d.total}</p>`+
+    `<p>类型分布：${Object.entries(d.by_type||{}).map(([k,v])=>`<span class="tag">${k} ${v}</span>`).join('')}</p>`;
+}
+loadVersions();loadStats();
+</script>
+</body>
+</html>

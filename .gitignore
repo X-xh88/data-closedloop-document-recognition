@@ -1,0 +1,14 @@
+# 按课程要求，不提交任何权重、数据集与个人答题文档
+*.pt
+*.onnx
+*.pth
+models/
+models_synthetic_backup/
+data/
+docs/
+results/figures/
+results/*.log
+*.log
+__pycache__/
+*.pyc
+.DS_Store

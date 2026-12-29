@@ -1,0 +1,13 @@
+{
+  "version": "v1_feedback",
+  "fp32_pt_mb": 6.18,
+  "fp32_onnx_mb": 12.11,
+  "int8_onnx_mb": 3.25,
+  "pt_gpu_mean_ms": 112.14,
+  "onnx_fp32_cpu_mean_ms": 64.71,
+  "onnx_fp32_cpu_p95_ms": 138.71,
+  "onnx_int8_cpu_mean_ms": 1265.78,
+  "onnx_int8_cpu_p95_ms": 2681.66,
+  "size_reduction_pct": 73.2,
+  "speedup_int8_vs_fp32": 0.05
+}
